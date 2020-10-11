@@ -1,4 +1,5 @@
-[Project Summary](https://learn.unity.com/project/create-with-code-game-jam):
+# Unity Learn CwC Game Jam Project Page
+## Project Summary [link](https://learn.unity.com/project/create-with-code-game-jam):
 > We’ll start jamming on Friday, October 23 at 09:00 PST / 18:00 CET / 12:00 ET and support you throughout the weekend with tips, tricks, and feedback as you develop your game. Final submissions are due Sunday, October 25 at 17:00 PST / 02:00 CET / 20:00 ET.  
 
 ## [Tutorial: Preparing for a Game Jam](https://learn.unity.com/tutorial/preparing-for-a-game-jam?projectId=5f7c70a8edbc2a001f38a80c#5f7b1db6edbc2a3309689301)
@@ -25,11 +26,6 @@
 
 ### 2. Task Management
 | Since we touched upon teamwork, it’s worth mentioning one of those resources early; [Trello](http://www.trello.com/) 
-# TODO
-
-- [ ] Collaboration options
-- [ ] Trial run using Unity Connect to submit final project [[ref](https://learn.unity.com/tutorial/preparing-for-a-game-jam?projectId=5f7c70a8edbc2a001f38a80c#5f7b1db6edbc2a3309689301)]
-
 
 
 # Tutorial - Game Jam Resources
@@ -41,3 +37,29 @@ OpenGameArt - As the name implies, this website is a community based resource fo
 * Itch.io Assets - Itch.io is not only a storefront, a Game Jam organizer and host, but also a hub full of wonderful game assets! Narrow your searches by a range of tags and filters to find inspiration or assets to use in your game; all for free!
 * Free Music Archive - another self-explanatory name, the Free Music Archive is an archive of free music. Ensure you search through FMA, and not Pro to access high quality, free music
 * Freesound - A collaborative database of free sound effects, Freesound is extremely useful during the audio stage of your project. Search, preview and download the perfect sound effect to enhance your game!  
+
+# Game Jam Structure
+
+3. Submitting your Game
+To submit your game, head to the Submissions tutorial page (not yet live - will be soon!). Instructions for building and uploading your **WebGL game** can be found within this Learn project.
+
+4. Rating Categories
+
+All successfully submitted entries will be rated by an internal committee on the following categories, following a 1-5 scoring rubric:
+**Art**
+This category rates the overall strength of the art assets used, as relating to environments, characters, and props. Having a consistent presentation and aesthetic which stands out are the key to achieving a high mark in this category.
+**Game Design**
+If your game features innovative ideas and mechanics, systems that play off each other nicely, or presents a tightly designed and well-thought out experience, you’ll be scoring high in this category.
+**Controls**
+Getting a high rating in controls can be done by achieving a responsive, intuitive control scheme which full heartedly supports your game design. Bonus points for accessibility considerations!
+**Audio**
+Having a balanced audio mix, with suitable music and sound effects which enhance the game’s aesthetics is a must for the Audio category.
+**Fun**
+Hard to quantify, but easy to feel - does the game make the player want to keep going? Does interacting with the systems, world and mechanics cause a smile of joy or a sheer focus of challenge? Can the player imagine this game as a starting point for a full video game production? If the answer to these questions is yes, the game will score highly here.
+
+
+The ratings for all categories will then be added up and averaged out by the ranking jury. 
+Based on the ratings, three winners will be chosen;
+Best Visuals
+Most Fun
+Best Overall Game
