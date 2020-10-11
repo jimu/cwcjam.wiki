@@ -1,5 +1,6 @@
 # Unity Learn CwC Game Jam Project Page
-## Project Summary [link](https://learn.unity.com/project/create-with-code-game-jam):
+
+## Project Summary [[link](https://learn.unity.com/project/create-with-code-game-jam)]
 > We’ll start jamming on Friday, October 23 at 09:00 PST / 18:00 CET / 12:00 ET and support you throughout the weekend with tips, tricks, and feedback as you develop your game. Final submissions are due Sunday, October 25 at 17:00 PST / 02:00 CET / 20:00 ET.  
 
 ## [Tutorial: Preparing for a Game Jam](https://learn.unity.com/tutorial/preparing-for-a-game-jam?projectId=5f7c70a8edbc2a001f38a80c#5f7b1db6edbc2a3309689301)
@@ -28,7 +29,7 @@
 | Since we touched upon teamwork, it’s worth mentioning one of those resources early; [Trello](http://www.trello.com/) 
 
 
-# Tutorial - Game Jam Resources
+## Tutorial - Game Jam Resources
 2.Finding Assets
 Here are some recommended links where you can find free Assets to use in your project. Keep in mind to take note of the license, as mentioned above.
 * Unity Asset Store - The official Unity Asset Store is home to thousands of Assets to use in your projects! While some of these Assets are paid, you can filter for free assets and get access to textures, models, animations, sounds, editor functionality, scripts, effects and many other Unity Assets and resources as submitted by our community of publishers.
